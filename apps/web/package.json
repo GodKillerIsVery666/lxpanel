@@ -13,15 +13,15 @@
   },
   "dependencies": {
     "@lxpanel/shared": "0.1.0",
-    "@vitejs/plugin-react": "latest",
-    "lucide-react": "latest",
-    "react": "latest",
-    "react-dom": "latest",
-    "vite": "latest",
-    "zod": "latest"
+    "@vitejs/plugin-react": "*",
+    "lucide-react": "^1.18.0",
+    "react": "*",
+    "react-dom": "*",
+    "vite": "*",
+    "zod": "*"
   },
   "devDependencies": {
-    "@types/react": "latest",
-    "@types/react-dom": "latest"
+    "@types/react": "*",
+    "@types/react-dom": "*"
   }
 }
