@@ -13,12 +13,12 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "@fastify/cookie": "latest",
-    "@fastify/cors": "latest",
-    "@fastify/rate-limit": "latest",
+    "@fastify/cookie": "*",
+    "@fastify/cors": "*",
+    "@fastify/rate-limit": "^11.0.0",
     "@fastify/static": "^9.1.3",
     "@lxpanel/shared": "0.1.0",
-    "fastify": "latest",
-    "zod": "latest"
+    "fastify": "*",
+    "zod": "*"
   }
 }
